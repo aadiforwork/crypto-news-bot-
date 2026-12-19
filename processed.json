@@ -6100,6 +6100,7 @@
     "b780b23c9c3b5774",
     "b7816b6f50304c92",
     "b781a4335ec05c5a",
+    "b78521a3c6627e16",
     "b78a4c71fc486436",
     "b7909622e87e952f",
     "b796079a4a13d914",
@@ -18884,10 +18885,19 @@
       "private",
       "reused",
       "taproot"
+    ],
+    [
+      "bitcoin",
+      "dormant",
+      "exceed",
+      "hours",
+      "million",
+      "movements",
+      "roughly",
+      "whale"
     ]
   ],
   "titles": [
-    "nvidia s jensen huang admits to more affairs as legal troubles mount",
     "nvidia s jensen huang described megaspeed customer dealings as normal and not unusual",
     "nvidia s jensen huang faces senate scrutiny despite trump backed return as ceo",
     "nvidia s jensen huang reportedly used humiliation to motivate staff who got too rich",
@@ -19676,6 +19686,7 @@
     "solana developers move to stop validators finishing work on blocks that already lost",
     "solana dex velocity halts trading over bug just months after relaunch",
     "solana drops beta label after more than six years",
+    "solana firm forward posts 548m loss refinances debt to avert forced sol sales",
     "solana foundation caps its validator delegation program at 12 months and 100 validators",
     "solana foundation takes majority interest in crypto data firm coingecko",
     "solana foundation takes majority stake in crypto data provider coingecko",
