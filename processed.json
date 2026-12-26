@@ -869,6 +869,7 @@
     "19804b8d2ac02993",
     "198eb0aebb575631",
     "1995817fc08f12d7",
+    "1999c508726ddbb3",
     "199af11b1cfa73e8",
     "199caa8318bb267a",
     "19a8d9fc0979f47c",
@@ -19611,6 +19612,26 @@
       "funds",
       "safe",
       "user"
+    ],
+    [
+      "2026",
+      "etfs",
+      "ether",
+      "exodus",
+      "pivot",
+      "record",
+      "staking",
+      "withdrawals"
+    ],
+    [
+      "2027",
+      "chiefs",
+      "fomc",
+      "four",
+      "hawkish",
+      "lose",
+      "shakeup",
+      "votes"
     ]
   ],
   "titles": [
