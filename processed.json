@@ -1438,6 +1438,7 @@
     "299886ddf3a48dc6",
     "29a5b52ac754df29",
     "29b236d3e94a555a",
+    "29beba592b62aad1",
     "29c1e5a022e48034",
     "29c2920f33c4ae36",
     "29ce9c906d1a185f",
@@ -2546,6 +2547,7 @@
     "48a168d4033a90f8",
     "48a86b3ca219b573",
     "48a98b30c9a4d5ef",
+    "48b1e3e7891911a0",
     "48bbb08e6c833738",
     "48d04c66258cf76e",
     "48d277327be28f19",
@@ -6527,6 +6529,7 @@
     "bb5709eb232d64aa",
     "bb5c1683e368af20",
     "bb60dc93d82230ce",
+    "bb642cfbb3309bd7",
     "bb68b3e077fdaf48",
     "bb72f744b9a385f2",
     "bb815b421707a215",
@@ -7909,6 +7912,7 @@
     "e2396ba21c9127c5",
     "e23fb3953bb4efbb",
     "e243e03021e547de",
+    "e24f55672eb57f15",
     "e255ffaf5de833ca",
     "e257db6b59183cbc",
     "e26adb8accbb61b8",
@@ -20542,10 +20546,26 @@
       "quantum",
       "ripple",
       "years"
+    ],
+    [
+      "attacks",
+      "bitcoin",
+      "fresh",
+      "iran",
+      "sinks",
+      "unleashes"
+    ],
+    [
+      "206m",
+      "crypto",
+      "december",
+      "fall",
+      "hack",
+      "losses",
+      "peckshield"
     ]
   ],
   "titles": [
-    "openai says its ai can break into linux at scale here s what it means for crypto",
     "openai says its models proved the local smoothing conjecture in every dimension",
     "openai says new safeguards cut reasoning extraction attacks on gpt 6 2 astra to 0 2",
     "openai seeks 30b funding round at 1 25t valuation ahead of potential ipo",
@@ -20813,6 +20833,7 @@
     "republicans accuse peltola allies of name confusion tactic in alaska senate race",
     "republicans face steep odds in senate control as election nears fortune",
     "republicans may face challenges in texas as border security loses voter priority",
+    "researcher links satoshi s first bitcoin to 5 gpu nvidia rig",
     "researchers flag inflated sweth and rsweth rates after swell hot key compromise",
     "retail investors now own 40 of us equity market value data shows",
     "retail money is dead wall street is how bitcoin actually wins",
